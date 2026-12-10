@@ -13,7 +13,9 @@ Jede veröffentlichte Arduino-Sketch-Version liegt in einem eigenen Ordner unter
 | V0.8.2 | `firmware/BR186_082_WLAN_Netzwerksuche/` | WLAN-Netzwerksuche | Vom Anwender als funktionsfähig beschrieben |
 | V0.8.3 | `firmware/BR186_083_Pruefdienste/` | V1-Lichtdienst, vorbereitete Pantografenbedienung | Nicht separat als Hardwaretest bestätigt |
 | V0.8.4 | *Quellsketch noch nicht im GitHub-Archiv* | Vier SA über zwei Servo-Wippen; Simulationslogik | Sketch liegt als lokales ZIP vor; Übertragung nach GitHub ausstehend; Servoanschlüsse nicht freigegeben |
-| V0.8.5 | `docs/V0.8.5_Stromsystemkonzept.md` | Geplante 15-kV/3-kV-Auswahl und Richtungswechsel | Nur Konzept, **kein Firmware-Release** |
+| V0.8.5 | `firmware/BR186_085_Stromsystem/` | Stromsystemwahl, vier Einzel-SA, zwei Wippen und Richtungsautomatik | Entwicklungsstand, siehe [Bedienung und Prüfung](docs/V0.8.5_Bedienung.md) |
+
+Die Prüfung der Archivstände und der GPIO-Belegung steht im [Entwicklungsbericht](docs/ENTWICKLUNGSBERICHT.md).
 
 ## Hardware
 
