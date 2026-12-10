@@ -12,7 +12,7 @@ Jede veröffentlichte Arduino-Sketch-Version liegt in einem eigenen Ordner unter
 | V0.8.1 | `firmware/BR186_081_WLAN_Netzwerk/` | WLAN-Profilverwaltung | Nicht separat als Hardwaretest bestätigt |
 | V0.8.2 | `firmware/BR186_082_WLAN_Netzwerksuche/` | WLAN-Netzwerksuche | Vom Anwender als funktionsfähig beschrieben |
 | V0.8.3 | `firmware/BR186_083_Pruefdienste/` | V1-Lichtdienst, vorbereitete Pantografenbedienung | Nicht separat als Hardwaretest bestätigt |
-| V0.8.4 | `firmware/BR186_084_Einzelstromabnehmer/` | Vier SA über zwei Servo-Wippen; Simulationslogik | Nicht separat als Hardwaretest bestätigt; Servoanschlüsse nicht freigegeben |
+| V0.8.4 | *Quellsketch noch nicht im GitHub-Archiv* | Vier SA über zwei Servo-Wippen; Simulationslogik | Sketch liegt als lokales ZIP vor; Übertragung nach GitHub ausstehend; Servoanschlüsse nicht freigegeben |
 | V0.8.5 | `docs/V0.8.5_Stromsystemkonzept.md` | Geplante 15-kV/3-kV-Auswahl und Richtungswechsel | Nur Konzept, **kein Firmware-Release** |
 
 ## Hardware
@@ -30,4 +30,4 @@ Jede veröffentlichte Arduino-Sketch-Version liegt in einem eigenen Ordner unter
 3. **Erase All Flash Before Sketch Upload = Disabled**, um gespeicherte Einstellungen nicht absichtlich zu löschen.
 4. Zunächst ohne Gleisanschluss testen. Für neuere Versionen zuerst kompilieren und Funktionsstand prüfen.
 
-Frühere Testsketche V0.1–V0.7 sind hier noch nicht archiviert, weil ihre vollständigen Quelldateien aktuell nicht vorliegen. Neue Releases erhalten künftig eigene Verzeichnisse und eine dokumentierte Änderungshistorie.
+Frühere Testsketche V0.1–V0.7 und der vollständige Sketch V0.8.4 sind hier noch nicht archiviert: V0.1–V0.7 liegen aktuell nicht als Dateien vor; V0.8.4 liegt bislang nur als lokales ZIP vor. Neue Releases erhalten künftig eigene Verzeichnisse und eine dokumentierte Änderungshistorie.
